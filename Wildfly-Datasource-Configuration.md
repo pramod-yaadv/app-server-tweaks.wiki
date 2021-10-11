@@ -54,4 +54,5 @@
 
 ## Ref. 
 1. https://access.redhat.com/solutions/309913
-1. http://federicovarela.blogspot.com/2008/01/isolation-level-en-hibernate.html
+2. http://federicovarela.blogspot.com/2008/01/isolation-level-en-hibernate.html
+3. https://access.redhat.com/solutions/309913#:~:text=To%20enable%20the%20cached%20connection,ccm%3D%22true%22%20explicitly.&text=Verify%20that%20%3Ccached%2Dconnection%2D,set%20debug%3D%22true%22%20.

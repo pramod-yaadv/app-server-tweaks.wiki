@@ -1,4 +1,5 @@
-`<datasource jndi-name="java:/jdbc/dsname" pool-name="dsname" enabled="true" use-java-context="true" use-ccm="true" statistics-enabled="true">`
+`<datasource jndi-name="java:/jdbc/dsname" pool-name="dsname" enabled="true" 
+    use-java-context="true" use-ccm="true" statistics-enabled="true">`
 
                     `<connection-url>jdbc:mysql://localhost:3306/mydb</connection-url>`
 
